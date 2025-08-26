@@ -1,0 +1,429 @@
+fileFormatVersion: 2
+guid: 65d0574a674213e4287e9e89aef8f3a7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 405001243185580677
+    second: LEVEL3 WAR_0002_0
+  - first:
+      213: -8086574662539242671
+    second: LEVEL3 WAR_0002_1
+  - first:
+      213: -3540136111887717512
+    second: LEVEL3 WAR_0002_2
+  - first:
+      213: -3267391916295221202
+    second: LEVEL3 WAR_0002_3
+  - first:
+      213: -5409055439677307093
+    second: LEVEL3 WAR_0002_4
+  - first:
+      213: -4429772594910911856
+    second: LEVEL3 WAR_0002_5
+  - first:
+      213: 3716705841183729365
+    second: LEVEL3 WAR_0002_6
+  - first:
+      213: 620472922688804775
+    second: LEVEL3 WAR_0002_7
+  - first:
+      213: -6741360481810071258
+    second: LEVEL3 WAR_0002_8
+  - first:
+      213: -3057947971818287308
+    second: LEVEL3 WAR_0002_9
+  - first:
+      213: 1964459492294913255
+    second: LEVEL3 WAR_0002_10
+  - first:
+      213: -3480207394153629132
+    second: LEVEL3 WAR_0002_11
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 9
+  spritePivot: {x: 0.7, y: 0.35}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_0
+      rect:
+        serializedVersion: 2
+        x: 952
+        y: 256
+        width: 76
+        height: 52
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 58a0ba12c7ade9500800000000000000
+      internalID: 405001243185580677
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_1
+      rect:
+        serializedVersion: 2
+        x: 1001
+        y: 289
+        width: 36
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1539cad5037b6cf80800000000000000
+      internalID: -8086574662539242671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_2
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 243
+        width: 16
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b666276f8eedec0800000000000000
+      internalID: -3540136111887717512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_3
+      rect:
+        serializedVersion: 2
+        x: 863
+        y: 254
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e209d3f0d54e7a2d0800000000000000
+      internalID: -3267391916295221202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_4
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 200
+        width: 32
+        height: 31
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b27c3ab6cbc2fe4b0800000000000000
+      internalID: -5409055439677307093
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_5
+      rect:
+        serializedVersion: 2
+        x: 772
+        y: 226
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 092239c7b494682c0800000000000000
+      internalID: -4429772594910911856
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_6
+      rect:
+        serializedVersion: 2
+        x: 876
+        y: 216
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d620664544649330800000000000000
+      internalID: 3716705841183729365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_7
+      rect:
+        serializedVersion: 2
+        x: 955
+        y: 225
+        width: 51
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a75d95f5dc5c9800800000000000000
+      internalID: 620472922688804775
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_8
+      rect:
+        serializedVersion: 2
+        x: 745
+        y: 199
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 621cadaeb50e172a0800000000000000
+      internalID: -6741360481810071258
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_9
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 206
+        width: 8
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43f0526758cff85d0800000000000000
+      internalID: -3057947971818287308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_10
+      rect:
+        serializedVersion: 2
+        x: 958
+        y: 198
+        width: 23
+        height: 24
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ece1e50089234b10800000000000000
+      internalID: 1964459492294913255
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: LEVEL3 WAR_0002_11
+      rect:
+        serializedVersion: 2
+        x: 983
+        y: 200
+        width: 20
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43af8ce50d1d3bfc0800000000000000
+      internalID: -3480207394153629132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      LEVEL3 WAR_0002_0: 405001243185580677
+      LEVEL3 WAR_0002_1: -8086574662539242671
+      LEVEL3 WAR_0002_10: 1964459492294913255
+      LEVEL3 WAR_0002_11: -3480207394153629132
+      LEVEL3 WAR_0002_2: -3540136111887717512
+      LEVEL3 WAR_0002_3: -3267391916295221202
+      LEVEL3 WAR_0002_4: -5409055439677307093
+      LEVEL3 WAR_0002_5: -4429772594910911856
+      LEVEL3 WAR_0002_6: 3716705841183729365
+      LEVEL3 WAR_0002_7: 620472922688804775
+      LEVEL3 WAR_0002_8: -6741360481810071258
+      LEVEL3 WAR_0002_9: -3057947971818287308
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

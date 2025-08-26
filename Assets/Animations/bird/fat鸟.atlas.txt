@@ -1,0 +1,76 @@
+
+fat鸟.png
+size: 640,162
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+L-leg
+  rotate: true
+  xy: 491, 14
+  size: 24, 79
+  orig: 24, 79
+  offset: 0, 0
+  index: -1
+R-leg
+  rotate: true
+  xy: 491, 14
+  size: 24, 79
+  orig: 24, 79
+  offset: 0, 0
+  index: -1
+beak
+  rotate: false
+  xy: 354, 4
+  size: 135, 27
+  orig: 137, 29
+  offset: 1, 1
+  index: -1
+birdcrista
+  rotate: false
+  xy: 475, 99
+  size: 163, 61
+  orig: 163, 61
+  offset: 0, 0
+  index: -1
+body
+  rotate: false
+  xy: 2, 2
+  size: 210, 158
+  orig: 212, 160
+  offset: 1, 1
+  index: -1
+eye
+  rotate: true
+  xy: 583, 21
+  size: 76, 46
+  orig: 78, 48
+  offset: 1, 1
+  index: -1
+head
+  rotate: true
+  xy: 354, 33
+  size: 127, 119
+  orig: 129, 121
+  offset: 1, 1
+  index: -1
+neck
+  rotate: true
+  xy: 214, 3
+  size: 17, 53
+  orig: 19, 55
+  offset: 1, 1
+  index: -1
+tail
+  rotate: false
+  xy: 475, 40
+  size: 106, 57
+  orig: 108, 59
+  offset: 1, 1
+  index: -1
+wing
+  rotate: false
+  xy: 214, 22
+  size: 138, 138
+  orig: 140, 140
+  offset: 1, 1
+  index: -1

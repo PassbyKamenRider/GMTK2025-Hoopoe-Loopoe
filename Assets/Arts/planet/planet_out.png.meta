@@ -1,0 +1,611 @@
+fileFormatVersion: 2
+guid: 4da85e14e7bc77a4c82c04657da6c3e1
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 836835789363210526
+    second: planet_out_0
+  - first:
+      213: 5732207973956249380
+    second: planet_out_1
+  - first:
+      213: 2324760748862915951
+    second: planet_out_2
+  - first:
+      213: -3264196034119974435
+    second: planet_out_3
+  - first:
+      213: 1419074452953433004
+    second: planet_out_4
+  - first:
+      213: 4034272897595780336
+    second: planet_out_5
+  - first:
+      213: -2534616495987273914
+    second: planet_out_6
+  - first:
+      213: -618751497613715972
+    second: planet_out_7
+  - first:
+      213: 2793433553772630858
+    second: planet_out_8
+  - first:
+      213: 1340137119229697023
+    second: planet_out_9
+  - first:
+      213: -7082494480007431898
+    second: planet_out_10
+  - first:
+      213: 7232423628087525913
+    second: planet_out_11
+  - first:
+      213: 2217824105934937992
+    second: planet_out_12
+  - first:
+      213: 2393484879170764343
+    second: planet_out_13
+  - first:
+      213: 6523038012981141479
+    second: planet_out_14
+  - first:
+      213: -4643010947044887407
+    second: planet_out_15
+  - first:
+      213: 6671551413345765972
+    second: planet_out_16
+  - first:
+      213: -8049407538707502764
+    second: planet_out_17
+  - first:
+      213: 5325746172641029028
+    second: planet_out_18
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 1
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: planet_out_0
+      rect:
+        serializedVersion: 2
+        x: 1731
+        y: 3066
+        width: 172
+        height: 53
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e19e35877b90d9b00800000000000000
+      internalID: 836835789363210526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_1
+      rect:
+        serializedVersion: 2
+        x: 1081
+        y: 2921
+        width: 225
+        height: 118
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 427e25228c4ec8f40800000000000000
+      internalID: 5732207973956249380
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_2
+      rect:
+        serializedVersion: 2
+        x: 1999
+        y: 2949
+        width: 235
+        height: 109
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f65cebf7595334020800000000000000
+      internalID: 2324760748862915951
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_3
+      rect:
+        serializedVersion: 2
+        x: 657
+        y: 2603
+        width: 222
+        height: 213
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd14a0d500f33b2d0800000000000000
+      internalID: -3264196034119974435
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_4
+      rect:
+        serializedVersion: 2
+        x: 2471
+        y: 2711
+        width: 160
+        height: 123
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ca30f1642b091b310800000000000000
+      internalID: 1419074452953433004
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_5
+      rect:
+        serializedVersion: 2
+        x: 546
+        y: 2470
+        width: 73
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fcae2c63dd9cf730800000000000000
+      internalID: 4034272897595780336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_6
+      rect:
+        serializedVersion: 2
+        x: 2685
+        y: 2508
+        width: 119
+        height: 146
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64f45d2d9bb33dcd0800000000000000
+      internalID: -2534616495987273914
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_7
+      rect:
+        serializedVersion: 2
+        x: 308
+        y: 2002
+        width: 127
+        height: 271
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf55e7c8ac0c967f0800000000000000
+      internalID: -618751497613715972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_8
+      rect:
+        serializedVersion: 2
+        x: 2967
+        y: 1897
+        width: 103
+        height: 298
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a435644540544c620800000000000000
+      internalID: 2793433553772630858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_9
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 1730
+        width: 57
+        height: 186
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffb500e0c9f199210800000000000000
+      internalID: 1340137119229697023
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_10
+      rect:
+        serializedVersion: 2
+        x: 300
+        y: 1090
+        width: 122
+        height: 266
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 629fd7b8bcce5bd90800000000000000
+      internalID: -7082494480007431898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_11
+      rect:
+        serializedVersion: 2
+        x: 3011
+        y: 1318
+        width: 97
+        height: 311
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9128c4188fabe5460800000000000000
+      internalID: 7232423628087525913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_12
+      rect:
+        serializedVersion: 2
+        x: 2895
+        y: 1085
+        width: 122
+        height: 172
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88fdc88164b47ce10800000000000000
+      internalID: 2217824105934937992
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_13
+      rect:
+        serializedVersion: 2
+        x: 498
+        y: 657
+        width: 209
+        height: 260
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 73efd3ef0dd573120800000000000000
+      internalID: 2393484879170764343
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_14
+      rect:
+        serializedVersion: 2
+        x: 2478
+        y: 550
+        width: 255
+        height: 233
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ef5c14238c768a50800000000000000
+      internalID: 6523038012981141479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_15
+      rect:
+        serializedVersion: 2
+        x: 735
+        y: 468
+        width: 124
+        height: 90
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 194b325b426b09fb0800000000000000
+      internalID: -4643010947044887407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_16
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 292
+        width: 232
+        height: 120
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45aca3db9ac169c50800000000000000
+      internalID: 6671551413345765972
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_17
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 315
+        width: 229
+        height: 121
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 459ecfabd72ca4090800000000000000
+      internalID: -8049407538707502764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: planet_out_18
+      rect:
+        serializedVersion: 2
+        x: 1354
+        y: 231
+        width: 230
+        height: 77
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab2a205de9d8e940800000000000000
+      internalID: 5325746172641029028
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5e97eb03825dee720800000000000000
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      planet_out_0: 836835789363210526
+      planet_out_1: 5732207973956249380
+      planet_out_10: -7082494480007431898
+      planet_out_11: 7232423628087525913
+      planet_out_12: 2217824105934937992
+      planet_out_13: 2393484879170764343
+      planet_out_14: 6523038012981141479
+      planet_out_15: -4643010947044887407
+      planet_out_16: 6671551413345765972
+      planet_out_17: -8049407538707502764
+      planet_out_18: 5325746172641029028
+      planet_out_2: 2324760748862915951
+      planet_out_3: -3264196034119974435
+      planet_out_4: 1419074452953433004
+      planet_out_5: 4034272897595780336
+      planet_out_6: -2534616495987273914
+      planet_out_7: -618751497613715972
+      planet_out_8: 2793433553772630858
+      planet_out_9: 1340137119229697023
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
